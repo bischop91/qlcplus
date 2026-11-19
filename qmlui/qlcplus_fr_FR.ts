@@ -4798,6 +4798,38 @@ Veuillez indiquer un autre nom.</translation>
 <context>
     <name>SettingsView2D</name>
     <message>
+        <source>Icons color</source>
+        <translation>Couleur des icônes</translation>
+    </message>
+    <message>
+        <source>Fill</source>
+        <translation>Plein</translation>
+    </message>
+    <message>
+        <source>Dot</source>
+        <translation>Pastille</translation>
+    </message>
+    <message>
+        <source>2D icon</source>
+        <translation>Icône 2D</translation>
+    </message>
+    <message>
+        <source>Icon size</source>
+        <translation>Taille de l&apos;icône</translation>
+    </message>
+    <message>
+        <source>Choose an image for the selected fixtures</source>
+        <translation>Choisir une image pour les projecteurs sélectionnés</translation>
+    </message>
+    <message>
+        <source>Restore the default look</source>
+        <translation>Revenir à l&apos;aspect d&apos;origine</translation>
+    </message>
+    <message>
+        <source>Select a fixture icon</source>
+        <translation>Choisir une icône de projecteur</translation>
+    </message>
+    <message>
         <location filename="qml/fixturesfunctions/SettingsView2D.qml" line="107"/>
         <source>Environment</source>
         <translation>Environnement</translation>

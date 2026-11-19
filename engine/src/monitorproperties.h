@@ -49,6 +49,7 @@ struct PreviewItem
     QString m_resource;         ///< Generic: source file
     QColor m_color;             ///< Generic: item color, Fixture: gel color
     int m_zoom = 0;             ///< Fixture: fixed zoom in degrees
+    int m_iconScale = 100;      ///< Fixture: 2D icon scale in percent
     quint32 m_flags = 0;        ///< Item flags as specified in the ItemsFlags enum
 };
 
@@ -187,6 +188,15 @@ public:
     /** Get/Set the color of a gel used to render a Fixture with with the given $fid, $head and $linked index */
     void setFixtureGelColor(quint32 fid, quint16 head, quint16 linked, QColor col);
     QColor fixtureGelColor(quint32 fid, quint16 head, quint16 linked) const;
+
+    /** Get/Set the path of a custom image used to render a Fixture in the 2D view.
+     *  An empty string means the default rendering */
+    void setFixtureIcon(quint32 fid, quint16 head, quint16 linked, QString path);
+    QString fixtureIcon(quint32 fid, quint16 head, quint16 linked) const;
+
+    /** Get/Set the scale (in percent) of the custom 2D icon of a Fixture */
+    void setFixtureIconScale(quint32 fid, quint16 head, quint16 linked, int percent);
+    int fixtureIconScale(quint32 fid, quint16 head, quint16 linked) const;
 
     /** Get/Set the fixed zoom degrees used to render a Fixture with with the given $fid, $head and $linked index */
     void setFixtureFixedZoom(quint32 fid, quint16 head, quint16 linked, int degrees);
